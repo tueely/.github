@@ -1,0 +1,24 @@
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask anything about Tueely or one of our open-source apps. For a bug in a specific app, open an issue in that repository instead.
+  - type: dropdown
+    id: project
+    attributes:
+      label: What is it about?
+      options:
+        - laxmihari (shop, till and dashboard)
+        - Tueely in general
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and what have you tried so far?
+    validations:
+      required: true

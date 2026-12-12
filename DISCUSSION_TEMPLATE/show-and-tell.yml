@@ -1,0 +1,8 @@
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What you made
+      description: A fork, a deployment for your own shop, a feature you added. Links and screenshots help.
+    validations:
+      required: true
