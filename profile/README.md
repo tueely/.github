@@ -33,6 +33,11 @@ Every business gets the parts it needs, built around how it already works. A res
 
 | Business | What it is | Site |
 | --- | --- | --- |
+| tueelyID: 0002 | Restaurant in Toronto: website and menu | Private |
+| tueelyID: 0004 | Indian Restaurant in Toronto: website and menu | Private |
+| tueelyID: 0005 | Indian Restaurant in Toronto: website and menu | Private |
+| tueelyID: 0006 | Italian Restaurant in Toronto: table bookings | Private |
+| tueelyID: 0009 | Grill Restaurant in Kenya: delivery | Private |
 | Laxmi Hari | Electrical and hardware shop, Kenya: till, stock and click-and-collect | [laxmihari.tuee.ly](https://laxmihari.tuee.ly) |
 | Petra Ave Market | Market in Toronto: pickup and delivery | [petra.tuee.ly](https://petra.tuee.ly) |
 | Wanaag Restaurant | Somali restaurant in Toronto: ordering, delivery and table bookings | [wanaag.tuee.ly](https://wanaag.tuee.ly) |
