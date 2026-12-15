@@ -29,6 +29,14 @@ Every business gets the parts it needs, built around how it already works. A res
 
 **Stack:** React Router 7 on Cloudflare Workers, Cloudflare D1 (SQLite), Tailwind CSS and shadcn/ui, with Stripe for card payments.
 
+## Open source deployment plan
+
+Looking into creating a boiler-plate that each restaurant or business deployment will fork. The boiler-plates will be extremely customize-able and will have a complete walk-through on the process of taking a boiler-plate and customizing it. This boilerplate will be called t1. To start, it will have 4 dashboards (owner, admin, kitchen, driver); delivery toggle-able, types of admin with degrees of access to the public site/menu, kitchen and delivery infrastructure re-usable and location-distant driven. It can also be customized to business that aren't restaurants like laxmihari.
+
+## Open source
+
+[**laxmihari**](https://github.com/tueely/laxmihari), the shop, till and dashboard we built for Laxmi Hari, is open source under the MIT licence. Issues and pull requests are welcome; [good first issues](https://github.com/tueely/laxmihari/labels/good%20first%20issue) are a good place to start.
+
 ## Live
 
 | Business | What it is | Site |
@@ -42,10 +50,6 @@ Every business gets the parts it needs, built around how it already works. A res
 | Petra Ave Market | Market in Toronto: pickup and delivery | [petra.tuee.ly](https://petra.tuee.ly) |
 | Wanaag Restaurant | Somali restaurant in Toronto: ordering, delivery and table bookings | [wanaag.tuee.ly](https://wanaag.tuee.ly) |
 | Khao Hakka | Restaurant in Toronto: website and menu | [khao.tuee.ly](https://khao.tuee.ly) |
-
-## Open source
-
-[**laxmihari**](https://github.com/tueely/laxmihari), the shop, till and dashboard we built for Laxmi Hari, is open source under the MIT licence. Issues and pull requests are welcome; [good first issues](https://github.com/tueely/laxmihari/labels/good%20first%20issue) are a good place to start.
 
 ## Work with us
 
